@@ -1,16 +1,41 @@
-# OrbisLoom Studio — Open-Source Public Beta Releases, CLI & Examples (MIT)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OrbisLoom/studio-releases/main/assets/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OrbisLoom/studio-releases/main/assets/banner-light.svg" />
+    <img alt="OrbisLoom Studio — Open-Source Visual AI Game Desk" src="https://raw.githubusercontent.com/OrbisLoom/studio-releases/main/assets/banner-dark.svg" width="100%" />
+  </picture>
+</p>
 
-> **AI 游戏可视化创作桌面 · 开源版本快照 / 无头与自带浏览器模式 / 标杆示例项目**
->
-> Official Site: https://orbisloom.com · Direct Download: https://studio.orbisloom.com/download · Play Portal: https://play.orbisloom.com
+<p align="center">
+  <a href="https://www.npmjs.com/package/@orbisloom/studio">
+    <img src="https://img.shields.io/npm/v/@orbisloom/studio?style=flat-square&color=0EA5E9&label=npm" alt="npm version" />
+  </a>
+  <a href="https://github.com/OrbisLoom/studio-releases/blob/main/LICENSE">
+    <img src="https://img.shields.io/badge/license-MIT-0D9488?style=flat-square" alt="MIT License" />
+  </a>
+  <img src="https://img.shields.io/badge/node-%3E%3D20-16A34A?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node >= 20" />
+  <img src="https://img.shields.io/badge/desktop-Win%20x64%20%7C%20macOS%20ARM64-334155?style=flat-square" alt="Desktop Platforms" />
+  <img src="https://img.shields.io/badge/MCP-Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20Antigravity-6366F1?style=flat-square" alt="MCP Compatible" />
+</p>
 
-本仓库按版本以 **MIT License** 公开发布 OrbisLoom Studio 的干净源码快照、~1.1 MB 无头/自带浏览器启动器、以及严格基于 `@orbisloom/vertecs` + OrbisLoom Studio 构建的独立示例项目。
+<p align="center">
+  <a href="https://orbisloom.com"><strong>Official Site</strong></a> ·
+  <a href="https://studio.orbisloom.com/download">Direct Download</a> ·
+  <a href="https://play.orbisloom.com">Play Portal</a> ·
+  <a href="https://github.com/OrbisLoom/vertecs">Vertecs Engine</a> ·
+  <a href="https://github.com/OrbisLoom/studio-releases/tree/main/examples/ancient-realms">Ancient Realms Example</a> ·
+  <a href="https://github.com/OrbisLoom/studio-releases/issues">Issues</a>
+</p>
+
+---
+
+**OrbisLoom Studio** 是面向 AI 时代的可视化 3D 游戏创作桌面（**Creative OS 画布 + 实时 3D Stage + 本地 MCP Daemon**）。本仓库按版本以 **MIT License** 公开发布完整干净源码、~1.1 MB 无头/自带浏览器启动器（`@orbisloom/studio`），以及严格基于 `@orbisloom/vertecs` + OrbisLoom Studio 联动的独立标杆示例项目。
 
 ---
 
 ## 1. 极速免装 / 无头浏览器模式（推荐开发者，~1.1 MB）
 
-无需下载 Electron 桌面壳、**无未签名系统拦截**，直接用你本机的 Chrome / Edge / Safari 打开可视化画布和 3D Stage，或以纯无头模式只跑本地 MCP Daemon：
+无需下载 Electron 桌面壳、**无未签名系统拦截**，直接用你本机的 Chrome / Edge / Safari 打开可视化画布与 3D Stage，或以纯无头模式只跑本地 MCP Daemon：
 
 ```bash
 # 默认：下载并校验 ~1.1 MB 运行时，自动在你的默认浏览器打开 Studio
@@ -62,11 +87,19 @@ npm run dev       # 打开 http://127.0.0.1:5173/?autostart=1
 npm test          # 跑无头确定性与平衡表热调测试
 ```
 
-在 OrbisLoom Studio 中点击 **Attach Companion Repo** 选择 `examples/ancient-realms`，即可在 Domain Atlas 与 3D Stage 中实时调试。
+在 OrbisLoom Studio 中点击 **Attach Companion Repo** 选择 `examples/ancient-realms`，即可在 Domain Atlas 与 3D Stage 中实时调试。也可在 [OrbisLoom Play](https://play.orbisloom.com/play/ancient-realms) 直接在线试玩。
 
 ---
 
-## 4. 从源码构建 OrbisLoom Studio（MIT License）
+## 4. 一行接入 AI 编程助手（Claude Code / Codex / Antigravity）
+
+```bash
+claude mcp add --transport http orbisloom-studio http://127.0.0.1:18420/mcp
+```
+
+---
+
+## 5. 从源码构建 OrbisLoom Studio（MIT License）
 
 ```bash
 git clone https://github.com/OrbisLoom/studio-releases.git
@@ -79,16 +112,23 @@ pnpm test
 
 ---
 
-## 5. 三步接入 AI 编程助手（Claude Code / Codex / Antigravity）
+## 6. 开源生态与反馈
 
-```bash
-claude mcp add --transport http orbisloom-studio http://127.0.0.1:18420/mcp
-```
-
----
-
-## 6. 公测反馈与开源生态
+| 仓库 / 包 | 定位 |
+| --- | --- |
+| [`@orbisloom/studio`](https://www.npmjs.com/package/@orbisloom/studio) | OrbisLoom Studio 无头 / 浏览器 CLI 与公测发版仓（MIT） |
+| [`@orbisloom/vertecs`](https://github.com/OrbisLoom/vertecs) | 无头优先、AI 友好的 TypeScript 3D ECS 引擎（WebGL2 / WebGPU） |
+| [`@orbisloom/open-game-protocol`](https://github.com/OrbisLoom/open-game-protocol) | 跨引擎 Creative OS 上下文与 `@AI` 协作协议 |
+| [`@orbisloom/arcade-sdk`](https://github.com/OrbisLoom/arcade-sdk) | Web 小游戏分发 SDK 与 G1–G8 门禁 CLI |
 
 - **Bug / 功能建议**：[GitHub Issues](https://github.com/OrbisLoom/studio-releases/issues/new/choose)
-- **开源引擎与协议**：[@orbisloom/vertecs](https://github.com/OrbisLoom/vertecs) · [@orbisloom/open-game-protocol](https://github.com/OrbisLoom/open-game-protocol) · [@orbisloom/arcade-sdk](https://github.com/OrbisLoom/arcade-sdk)
 - **License**：[MIT](./LICENSE)
+
+<p align="center">
+  <br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://orbisloom.com/brand/orbisloom-wordmark-transparent-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://orbisloom.com/brand/orbisloom-wordmark-transparent-light.svg" />
+    <img alt="OrbisLoom" src="https://orbisloom.com/brand/orbisloom-wordmark-transparent-dark.svg" height="36" />
+  </picture>
+</p>

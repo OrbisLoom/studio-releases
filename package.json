@@ -1,6 +1,6 @@
 {
   "name": "@orbisloom/studio",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "OrbisLoom Studio — Open-source Visual AI Game Desk (Creative OS canvas + Live 3D Stage + MCP daemon + Headless/Browser CLI)",
   "type": "module",
   "license": "MIT",
