@@ -3,7 +3,7 @@
  * OrbisLoom Studio — Zero-Electron Headless & Bring-Your-Own-Browser Launcher.
  *
  * Downloads and SHA-256 verifies the compact (~1.1 MB) self-contained Studio runtime
- * (`daemon.mjs` + `renderer/` SPA + `orbisloom-mcp.mjs`) from https://dl.orbisloom.com/studio,
+ * (`daemon.mjs` + `renderer/` SPA + `orbisloom-mcp.mjs`) from Cloudflare R2,
  * boots the local HTTP + WebSocket + MCP daemon, and opens Studio in your own browser
  * (or runs pure headless with `--headless`).
  *
@@ -22,7 +22,7 @@ import zlib from 'node:zlib';
 
 const DEFAULT_MANIFEST_URL =
   process.env.ORBIS_OTA_MANIFEST_URL?.trim() ||
-  'https://dl.orbisloom.com/studio/studio-payload-latest.json';
+  'https://pub-7599771b5ab34e0d9c6975686457d4a8.r2.dev/studio/studio-payload-latest.json';
 const ORBIS_HOME = process.env.ORBIS_HOME?.trim()
   ? path.resolve(process.env.ORBIS_HOME.trim())
   : path.join(os.homedir(), '.orbisloom');
@@ -90,7 +90,7 @@ Options:
   --host <ip>         Bind host interface (default: 127.0.0.1)
   --lan               Bind 0.0.0.0 for LAN / Tailscale multi-user access
   --token <secret>    Explicit session token (default: random per run)
-  --update            Force check & refresh runtime from dl.orbisloom.com
+  --update            Force check & refresh runtime from Cloudflare R2
   --offline           Use cached runtime without checking for updates
   -v, --version       Print installed runtime version
   -h, --help          Show this help

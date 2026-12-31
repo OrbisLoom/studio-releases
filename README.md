@@ -21,7 +21,7 @@ npx github:OrbisLoom/studio-releases --headless
 npx github:OrbisLoom/studio-releases --port 18420 --lan
 ```
 
-> 环境要求：Node.js `>= 20`。首次运行自动从 `https://dl.orbisloom.com/studio` 拉取并校验 SHA-256，缓存在 `~/.orbisloom/cli-runtime`。
+> 环境要求：Node.js `>= 20`。首次运行自动从 Cloudflare R2 边缘直链拉取并校验 SHA-256，缓存在 `~/.orbisloom/cli-runtime`。
 
 ---
 
@@ -29,11 +29,11 @@ npx github:OrbisLoom/studio-releases --port 18420 --lan
 
 | 平台 | 文件 | 说明 |
 | --- | --- | --- |
-| **Windows x64** | [OrbisLoom-Studio-Setup-0.1.3-win-x64.exe](https://dl.orbisloom.com/studio/OrbisLoom-Studio-Setup-0.1.3-win-x64.exe) | 安装向导（支持自动增量更新） |
-| **Windows x64 便携版** | [OrbisLoom-Studio-0.1.3-win-x64.zip](https://dl.orbisloom.com/studio/OrbisLoom-Studio-0.1.3-win-x64.zip) | 免安装解压即用 |
-| **macOS Apple Silicon** | [OrbisLoom-Studio-0.1.3-mac-arm64.dmg](https://dl.orbisloom.com/studio/OrbisLoom-Studio-0.1.3-mac-arm64.dmg) | M1 / M2 / M3 / M4 原生镜像 |
-| **macOS Apple Silicon ZIP** | [OrbisLoom-Studio-0.1.3-mac-arm64.zip](https://dl.orbisloom.com/studio/OrbisLoom-Studio-0.1.3-mac-arm64.zip) | 压缩包 |
-| **完整性校验** | [SHA256SUMS.txt](https://dl.orbisloom.com/studio/SHA256SUMS.txt) | 全部发行文件 SHA-256 校验值 |
+| **Windows x64** | [OrbisLoom-Studio-Setup-0.1.3-win-x64.exe](https://pub-7599771b5ab34e0d9c6975686457d4a8.r2.dev/studio/OrbisLoom-Studio-Setup-0.1.3-win-x64.exe) | 安装向导（支持自动增量更新） |
+| **Windows x64 便携版** | [OrbisLoom-Studio-0.1.3-win-x64.zip](https://pub-7599771b5ab34e0d9c6975686457d4a8.r2.dev/studio/OrbisLoom-Studio-0.1.3-win-x64.zip) | 免安装解压即用 |
+| **macOS Apple Silicon** | [OrbisLoom-Studio-0.1.3-mac-arm64.dmg](https://pub-7599771b5ab34e0d9c6975686457d4a8.r2.dev/studio/OrbisLoom-Studio-0.1.3-mac-arm64.dmg) | M1 / M2 / M3 / M4 原生镜像 |
+| **macOS Apple Silicon ZIP** | [OrbisLoom-Studio-0.1.3-mac-arm64.zip](https://pub-7599771b5ab34e0d9c6975686457d4a8.r2.dev/studio/OrbisLoom-Studio-0.1.3-mac-arm64.zip) | 压缩包 |
+| **完整性校验** | [SHA256SUMS.txt](https://pub-7599771b5ab34e0d9c6975686457d4a8.r2.dev/studio/SHA256SUMS.txt) | 全部发行文件 SHA-256 校验值 |
 
 ### 公测版未签名首次启动说明
 
