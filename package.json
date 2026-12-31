@@ -4,6 +4,10 @@
   "description": "OrbisLoom Studio — Open-source Visual AI Game Desk (Creative OS canvas + Live 3D Stage + MCP daemon + Headless/Browser CLI)",
   "type": "module",
   "license": "MIT",
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  },
   "homepage": "https://studio.orbisloom.com",
   "repository": {
     "type": "git",
