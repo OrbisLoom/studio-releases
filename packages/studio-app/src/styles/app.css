@@ -1,0 +1,20 @@
+@import '@orbisloom/ui/styles/globals.css';
+@source "../";
+
+:root {
+  --ol-canvas-dot: rgba(20, 22, 28, 0.17);
+  --ol-canvas-line: rgba(20, 22, 28, 0.055);
+}
+
+.dark {
+  --ol-canvas-dot: rgba(245, 246, 249, 0.16);
+  --ol-canvas-line: rgba(245, 246, 249, 0.045);
+}
+
+html,
+body,
+#app {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}

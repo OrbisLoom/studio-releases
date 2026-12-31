@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "slug": "ancient-realms",
+  "version": "0.1.0",
+  "title": {
+    "zh-CN": "四朝神迹 · 体素古文明沙盒",
+    "en-US": "Ancient Realms · Voxel Dynasty Sandbox"
+  },
+  "summary": {
+    "zh-CN": "等轴体素 3D 四大古文明上帝沙盒——筑坝蓄湖、落雷决堤灭山火、点亮万家灯火、捏出天命小人并零停机切换华夏/古埃及/古希腊/古巴比伦。",
+    "en-US": "Isometric Voxel 3D Four-Civilization God Sandbox—sculpt dams, breach floods to douse wildfires, light night lanterns, craft Chosen Heroes, and hot-swap dynasties in 0ms."
+  },
+  "category": "casual-sim",
+  "tags": ["3d", "voxel", "god-sim", "cozy", "vertecs"],
+  "entry": "index.html",
+  "sdkVersion": "^0.1.0",
+  "orientation": "landscape",
+  "inputs": ["pointer", "touch", "keyboard"],
+  "wasmThreads": false,
+  "media": {
+    "cover": "promo/cover.svg"
+  },
+  "leaderboards": [
+    {
+      "key": "prosperity-score",
+      "sort": "desc",
+      "label": "城邦繁荣总分"
+    }
+  ]
+}

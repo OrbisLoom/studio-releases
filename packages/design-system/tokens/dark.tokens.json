@@ -1,0 +1,90 @@
+{
+  "bg": {
+    "base": "#111318",
+    "body": "#12141a",
+    "canvas": "#0e1015",
+    "surface": "#171a21",
+    "float": "#181b22",
+    "elevated": "#1f232c",
+    "float-elevated": "#1f232c",
+    "float-glass": "rgba(24, 27, 34, 0.84)",
+    "float-glass-strong": "rgba(24, 27, 34, 0.93)",
+    "input": "rgba(12, 14, 19, 0.72)",
+    "input-hover": "rgba(16, 19, 25, 0.88)",
+    "tooltip": "#232731",
+    "hover": "rgba(255, 255, 255, 0.075)",
+    "overlay": "rgba(255, 255, 255, 0.048)",
+    "overlay-hover": "rgba(255, 255, 255, 0.088)",
+    "overlay-active": "rgba(255, 255, 255, 0.135)",
+    "overlay-disabled": "rgba(255, 255, 255, 0.035)",
+    "invert": "#f5f6f9",
+    "invert-hover": "#ffffff",
+    "invert-active": "#e3e5ec",
+    "highlight": "#3b82f6",
+    "highlight-hover": "#2563eb",
+    "highlight-active": "#1d4ed8",
+    "highlight-subtle": "rgba(59, 130, 246, 0.16)",
+    "ai": "#8b5cf6",
+    "ai-hover": "#7c3aed",
+    "ai-active": "#6d28d9",
+    "ai-subtle": "rgba(139, 92, 246, 0.16)",
+    "scrim": "rgba(5, 6, 10, 0.68)",
+    "checker": "#22252e"
+  },
+  "text": {
+    "default": "#f5f6f9",
+    "secondary": "rgba(245, 246, 249, 0.78)",
+    "tertiary": "rgba(245, 246, 249, 0.56)",
+    "disabled": "rgba(245, 246, 249, 0.30)",
+    "onbrand": "#111318",
+    "onbrand-secondary": "rgba(17, 19, 24, 0.70)",
+    "onaccent": "#ffffff",
+    "highlight": "#60a5fa",
+    "ai": "#c4b5fd"
+  },
+  "icon": {
+    "default": "#eef0f6",
+    "secondary": "rgba(238, 240, 246, 0.74)",
+    "tertiary": "rgba(238, 240, 246, 0.50)",
+    "disabled": "rgba(238, 240, 246, 0.26)",
+    "onbrand": "#111318",
+    "onaccent": "#ffffff"
+  },
+  "border": {
+    "l1": "rgba(255, 255, 255, 0.09)",
+    "l2": "rgba(255, 255, 255, 0.16)",
+    "l3": "rgba(255, 255, 255, 0.26)",
+    "specular": "rgba(255, 255, 255, 0.10)",
+    "highlight": "rgba(96, 165, 250, 0.58)",
+    "ai": "rgba(167, 139, 250, 0.52)",
+    "ring": "rgba(59, 130, 246, 0.44)"
+  },
+  "status": {
+    "success": "#34d399",
+    "success-surface": "rgba(52, 211, 153, 0.14)",
+    "success-border": "rgba(52, 211, 153, 0.32)",
+    "warning": "#fbbf24",
+    "warning-surface": "rgba(251, 191, 36, 0.14)",
+    "warning-border": "rgba(251, 191, 36, 0.30)",
+    "danger": "#f87171",
+    "danger-hover": "#ef4444",
+    "danger-surface": "rgba(248, 113, 113, 0.14)",
+    "danger-surface-hover": "rgba(248, 113, 113, 0.23)",
+    "danger-border": "rgba(248, 113, 113, 0.34)",
+    "info": "#38bdf8",
+    "info-surface": "rgba(56, 189, 248, 0.15)"
+  },
+  "axis": {
+    "x": "#fb7185",
+    "y": "#4ade80",
+    "z": "#60a5fa"
+  },
+  "loom": {
+    "asset": "#f472b6",
+    "forge": "#fb923c",
+    "cast": "#a78bfa",
+    "entity": "#38bdf8",
+    "system": "#2dd4bf",
+    "plugin": "#34d399"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "@orbisloom/design-system",
+  "version": "0.1.3",
+  "private": false,
+  "type": "module",
+  "description": "OrbisLoom Design System — Dual-theme semantic design tokens (Tailwind CSS v4 + TypeScript)",
+  "scripts": {
+    "build": "node scripts/build-tokens.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --passWithNoTests"
+  },
+  "exports": {
+    "./theme/tailwind-v4": "./src/theme/tailwind-v4/theme.css",
+    "./theme/ts": {
+      "types": "./src/theme/ts/themes.ts",
+      "import": "./src/theme/ts/themes.ts"
+    }
+  },
+  "files": [
+    "tokens",
+    "src"
+  ]
+}

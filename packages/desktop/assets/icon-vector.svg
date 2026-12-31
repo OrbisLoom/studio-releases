@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <!-- Squircle tile clip -->
+    <clipPath id="tileClip">
+      <rect x="84" y="84" width="856" height="856" rx="196" ry="196" />
+    </clipPath>
+
+    <!-- Front-of-sphere clip (in each ring's local rotated coordinates: y >= 512 passes in front of sphere!) -->
+    <clipPath id="frontHemisphere">
+      <rect x="0" y="512" width="1024" height="512" />
+    </clipPath>
+
+    <!-- Obsidian-indigo base gradient -->
+    <linearGradient id="tileBg" x1="18%" y1="8%" x2="82%" y2="94%">
+      <stop offset="0%" stop-color="#1A2438" />
+      <stop offset="48%" stop-color="#0F1523" />
+      <stop offset="100%" stop-color="#080B12" />
+    </linearGradient>
+
+    <!-- Ambient internal glow -->
+    <radialGradient id="ambientGlow" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.16" />
+      <stop offset="52%" stop-color="#F59E0B" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#080B12" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Tile inner glass rim -->
+    <linearGradient id="tileRim" x1="25%" y1="0%" x2="75%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.24" />
+      <stop offset="35%" stop-color="#93C5FD" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.12" />
+    </linearGradient>
+
+    <!-- Planet Orbis 3D sphere shading -->
+    <radialGradient id="planetFill" cx="38%" cy="34%" r="68%">
+      <stop offset="0%" stop-color="#364B75" />
+      <stop offset="42%" stop-color="#1B2742" />
+      <stop offset="82%" stop-color="#0D1322" />
+      <stop offset="100%" stop-color="#070A13" />
+    </radialGradient>
+
+    <!-- Planet fresnel rim -->
+    <linearGradient id="planetRim" x1="15%" y1="12%" x2="85%" y2="88%">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.65" />
+      <stop offset="48%" stop-color="#38BDF8" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.52" />
+    </linearGradient>
+
+    <!-- Continuous Brass/Amber Loom Ring Gradient (darker on upper/back arc, luminous on lower/front arc) -->
+    <linearGradient id="brassRing" x1="25%" y1="15%" x2="55%" y2="95%">
+      <stop offset="0%" stop-color="#92400E" />
+      <stop offset="42%" stop-color="#D97706" />
+      <stop offset="72%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#FDE68A" />
+    </linearGradient>
+
+    <!-- Continuous Celadon Cyan-Teal Loom Ring Gradient -->
+    <linearGradient id="tealRing" x1="30%" y1="15%" x2="60%" y2="95%">
+      <stop offset="0%" stop-color="#115E59" />
+      <stop offset="42%" stop-color="#0D9488" />
+      <stop offset="75%" stop-color="#2DD4BF" />
+      <stop offset="100%" stop-color="#99F6E4" />
+    </linearGradient>
+
+    <!-- Creative Spark Core -->
+    <radialGradient id="coreHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FEF3C7" stop-opacity="0.95" />
+      <stop offset="38%" stop-color="#FBBF24" stop-opacity="0.48" />
+      <stop offset="75%" stop-color="#2DD4BF" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="coreGem" cx="38%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#FDE68A" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </radialGradient>
+  </defs>
+
+  <!-- Outer soft drop shadow -->
+  <rect x="88" y="102" width="848" height="848" rx="196" ry="196" fill="#000000" fill-opacity="0.42" />
+
+  <!-- Main Squircle Tile -->
+  <g clip-path="url(#tileClip)">
+    <rect x="84" y="84" width="856" height="856" fill="url(#tileBg)" />
+    <rect x="84" y="84" width="856" height="856" fill="url(#ambientGlow)" />
+
+    <!-- Subtle Creative OS infinite-canvas coordinate weave -->
+    <g stroke="#94A3B8" stroke-opacity="0.055" stroke-width="2">
+      <line x1="256" y1="84" x2="256" y2="940" />
+      <line x1="512" y1="84" x2="512" y2="940" />
+      <line x1="768" y1="84" x2="768" y2="940" />
+      <line x1="84" y1="256" x2="940" y2="256" />
+      <line x1="84" y1="512" x2="940" y2="512" />
+      <line x1="84" y1="768" x2="940" y2="768" />
+      <circle cx="512" cy="512" r="308" fill="none" stroke-dasharray="10 14" stroke-opacity="0.08" />
+    </g>
+
+    <!-- 1. FULL CONTINUOUS RINGS (Back halves occluded naturally by the planet sphere) -->
+    <g transform="rotate(-13 512 512)">
+      <ellipse cx="512" cy="512" rx="334" ry="104" fill="none" stroke="url(#tealRing)" stroke-width="34" />
+    </g>
+    <g transform="rotate(-27 512 512)">
+      <ellipse cx="512" cy="512" rx="348" ry="122" fill="none" stroke="url(#brassRing)" stroke-width="40" />
+    </g>
+
+    <!-- 2. PLANET SPHERE ("ORBIS") -->
+    <circle cx="512" cy="524" r="204" fill="#02040A" fill-opacity="0.55" />
+    <circle cx="512" cy="512" r="202" fill="url(#planetFill)" />
+    <g opacity="0.16" stroke="#7DD3FC" stroke-width="3" fill="none">
+      <ellipse cx="512" cy="512" rx="112" ry="200" transform="rotate(-22 512 512)" />
+      <ellipse cx="512" cy="512" rx="200" ry="68" transform="rotate(-22 512 512)" />
+    </g>
+    <circle cx="512" cy="512" r="200.5" fill="none" stroke="url(#planetRim)" stroke-width="5" />
+
+    <!-- Ring cast shadow on lower sphere hemisphere -->
+    <g transform="rotate(-24 512 512)">
+      <path
+        d="M 318 576 Q 512 648 706 576"
+        fill="none"
+        stroke="#03060E"
+        stroke-opacity="0.50"
+        stroke-width="42"
+        stroke-linecap="round"
+      />
+    </g>
+
+    <!-- 3. CREATIVE SPARK CORE -->
+    <circle cx="512" cy="486" r="88" fill="url(#coreHalo)" />
+    <circle cx="512" cy="486" r="32" fill="url(#coreGem)" />
+    <circle cx="502" cy="476" r="9" fill="#FFFFFF" fill-opacity="0.9" />
+
+    <!-- 4. FRONT HEMISPHERES OF CONTINUOUS RINGS (Zero vertex seams!) -->
+    <g transform="rotate(-13 512 512)" clip-path="url(#frontHemisphere)">
+      <ellipse cx="512" cy="512" rx="334" ry="104" fill="none" stroke="url(#tealRing)" stroke-width="34" />
+      <path
+        d="M 800 562 A 334 104 0 0 1 224 562"
+        fill="none"
+        stroke="#CCFBF1"
+        stroke-opacity="0.48"
+        stroke-width="5"
+        stroke-linecap="round"
+      />
+    </g>
+
+    <g transform="rotate(-27 512 512)" clip-path="url(#frontHemisphere)">
+      <ellipse cx="512" cy="512" rx="348" ry="122" fill="none" stroke="url(#brassRing)" stroke-width="40" />
+      <path
+        d="M 812 572 A 348 122 0 0 1 212 572"
+        fill="none"
+        stroke="#FEF3C7"
+        stroke-opacity="0.62"
+        stroke-width="6.5"
+        stroke-linecap="round"
+      />
+    </g>
+  </g>
+
+  <!-- Crisp inner glass border -->
+  <rect
+    x="86"
+    y="86"
+    width="852"
+    height="852"
+    rx="194"
+    ry="194"
+    fill="none"
+    stroke="url(#tileRim)"
+    stroke-width="5"
+  />
+</svg>

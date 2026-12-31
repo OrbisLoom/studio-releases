@@ -1,8 +1,10 @@
-# OrbisLoom Studio — Public Beta Releases & CLI
+# OrbisLoom Studio — Open-Source Public Beta Releases, CLI & Examples (MIT)
 
-> **AI 游戏可视化创作桌面 · 桌面端安装包 / 无头与自带浏览器模式 / 公测问题反馈**
+> **AI 游戏可视化创作桌面 · 开源版本快照 / 无头与自带浏览器模式 / 标杆示例项目**
 >
 > Official Site: https://orbisloom.com · Direct Download: https://studio.orbisloom.com/download · Play Portal: https://play.orbisloom.com
+
+本仓库按版本以 **MIT License** 公开发布 OrbisLoom Studio 的干净源码快照、~1.1 MB 无头/自带浏览器启动器、以及严格基于 `@orbisloom/vertecs` + OrbisLoom Studio 构建的独立示例项目。
 
 ---
 
@@ -36,28 +38,57 @@ npx github:OrbisLoom/studio-releases --port 18420 --lan
 | **完整性校验** | [SHA256SUMS.txt](https://pub-7599771b5ab34e0d9c6975686457d4a8.r2.dev/studio/SHA256SUMS.txt) | 全部发行文件 SHA-256 校验值 |
 
 ### 公测版未签名首次启动说明
-
-公测阶段桌面安装包暂未购置商业代码签名证书（若不想处理系统弹窗，推荐直接用上方 **1.1 MB 自带浏览器模式**）：
 - **Windows**：如弹出 Microsoft Defender SmartScreen，点击 **「更多信息」→「仍要运行」**。
-- **macOS**：将 `OrbisLoom Studio.app` 拖入「应用程序」后，如提示「已损坏 / 无法验证开发者」，在终端执行：
+- **macOS**：将 `OrbisLoom Studio.app` 拖入「应用程序」后，如提示无法验证开发者，在终端执行：
   ```bash
   xattr -cr "/Applications/OrbisLoom Studio.app"
   ```
 
 ---
 
-## 3. 三步上手（接入 Claude Code / Codex / Antigravity）
+## 3. 官方标杆示例项目（严格 `@orbisloom/vertecs` + Studio 联动）
 
-1. **启动 Studio**（桌面端或 `npx github:OrbisLoom/studio-releases`），默认本地端口为 `http://127.0.0.1:18420`。
-2. **一行接入你的 AI 编程助手**：
-   ```bash
-   claude mcp add --transport http orbisloom-studio http://127.0.0.1:18420/mcp
-   ```
-3. **开工**：在单画布上记录创意、拆分里程碑、标注修改点（`@AI`），或直接把任意已有项目挂载到 Studio 的 3D Stage 实时预览与微调。
+### [`examples/ancient-realms`](./examples/ancient-realms) — 四朝神迹 · 体素古文明沙盒
+- **100% 独立零私有依赖**：仅依赖公开发布的 `@orbisloom/vertecs@^0.3.2` + `three`，零外部重资产包；
+- **完整接入 OrbisLoom Studio**：
+  - `src/domains/realms/defs.ts` 导出 `REALM_BALANCE`（10 项）与 `GOD_POWERS`（7 项），Studio Domain Atlas 自动扫描并在运行中 0ms 滑杆热调；
+  - `src/main.ts` 接入 `connectOrbisStudio`（`/ws/devtools` CommandBus 派发、实时画面抓帧、3D 空间 `@AI` 点击拾取）；
+  - 自带无头确定性双世界测试（`G5`）与领域单测。
+
+```bash
+cd examples/ancient-realms
+npm install
+npm run dev       # 打开 http://127.0.0.1:5173/?autostart=1
+npm test          # 跑无头确定性与平衡表热调测试
+```
+
+在 OrbisLoom Studio 中点击 **Attach Companion Repo** 选择 `examples/ancient-realms`，即可在 Domain Atlas 与 3D Stage 中实时调试。
 
 ---
 
-## 4. 公测反馈与问题提交
+## 4. 从源码构建 OrbisLoom Studio（MIT License）
 
-- **Bug / 功能建议**：直接在本仓库提交 [GitHub Issue](https://github.com/OrbisLoom/studio-releases/issues/new/choose)
-- **开源引擎核心**：[@orbisloom/vertecs](https://github.com/OrbisLoom/vertecs) · [@orbisloom/open-game-protocol](https://github.com/OrbisLoom/open-game-protocol) · [@orbisloom/arcade-sdk](https://github.com/OrbisLoom/arcade-sdk)
+```bash
+git clone https://github.com/OrbisLoom/studio-releases.git
+cd studio-releases
+pnpm install
+pnpm build
+pnpm typecheck
+pnpm test
+```
+
+---
+
+## 5. 三步接入 AI 编程助手（Claude Code / Codex / Antigravity）
+
+```bash
+claude mcp add --transport http orbisloom-studio http://127.0.0.1:18420/mcp
+```
+
+---
+
+## 6. 公测反馈与开源生态
+
+- **Bug / 功能建议**：[GitHub Issues](https://github.com/OrbisLoom/studio-releases/issues/new/choose)
+- **开源引擎与协议**：[@orbisloom/vertecs](https://github.com/OrbisLoom/vertecs) · [@orbisloom/open-game-protocol](https://github.com/OrbisLoom/open-game-protocol) · [@orbisloom/arcade-sdk](https://github.com/OrbisLoom/arcade-sdk)
+- **License**：[MIT](./LICENSE)

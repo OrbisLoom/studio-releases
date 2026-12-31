@@ -1,0 +1,103 @@
+@keyframes ol-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes ol-pop-in {
+  from {
+    opacity: 0;
+    transform: translateY(-2px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes ol-dialog-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.975);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes ol-slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes ol-pulse-dot {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.5;
+    transform: scale(0.84);
+  }
+}
+
+@keyframes ol-indeterminate {
+  0% {
+    transform: translateX(-100%) scaleX(0.35);
+  }
+  50% {
+    transform: translateX(30%) scaleX(0.6);
+  }
+  100% {
+    transform: translateX(260%) scaleX(0.35);
+  }
+}
+
+@keyframes ol-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.ol-animate-pop-in {
+  animation: ol-pop-in 140ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ol-animate-dialog-in {
+  animation: ol-dialog-in 170ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ol-animate-slide-up {
+  animation: ol-slide-up 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ol-animate-fade-in {
+  animation: ol-fade-in 150ms ease-out;
+}
+
+.ol-animate-pulse-dot {
+  animation: ol-pulse-dot 2.2s ease-in-out infinite;
+}
+
+.ol-animate-indeterminate {
+  animation: ol-indeterminate 1.25s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.ol-animate-shimmer {
+  background-size: 200% 100%;
+  animation: ol-shimmer 1.6s linear infinite;
+}

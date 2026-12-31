@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d172a"/>
+      <stop offset="55%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#3b2820"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="48%" r="46%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#sky)"/>
+  <circle cx="960" cy="148" r="56" fill="#fde047" opacity="0.88"/>
+  <ellipse cx="620" cy="410" rx="520" ry="240" fill="url(#glow)"/>
+
+  <!-- Isometric Voxel Cutaway Island Slab -->
+  <polygon points="180,430 640,240 1100,410 640,620" fill="#5b9e5d"/>
+  <polygon points="180,430 640,620 640,672 180,482" fill="#846546"/>
+  <polygon points="180,462 640,652 640,676 180,486" fill="#46372b"/>
+  <polygon points="640,620 1100,410 1100,464 640,676" fill="#6b5037"/>
+
+  <!-- Winding Stepped Voxel River & Cutaway Waterfall -->
+  <polygon points="695,264 775,294 615,610 535,576" fill="#29a3b8"/>
+  <polygon points="535,576 615,610 615,664 535,630" fill="#38bdf8" opacity="0.86"/>
+  <polygon points="545,580 605,606 605,614 545,588" fill="#e0f2fe"/>
+
+  <!-- Cross-River Arched Voxel Bridge -->
+  <polygon points="585,412 730,468 712,492 567,436" fill="#f3ede0"/>
+  <polygon points="632,390 688,412 674,436 618,414" fill="#b93829"/>
+  <polygon points="622,380 698,410 682,424 606,394" fill="#2b3748"/>
+
+  <!-- Central Voxel Double-Eave Terrace Palace Wonder -->
+  <polygon points="390,375 510,322 615,368 495,422" fill="#f5f0e4"/>
+  <polygon points="495,422 615,368 615,398 495,452" fill="#d6cfc0"/>
+  <polygon points="390,375 495,422 495,452 390,405" fill="#e5dfd2"/>
+  <rect x="442" y="314" width="116" height="62" rx="3" fill="#c53828"/>
+  <rect x="486" y="338" width="28" height="38" fill="#fbbf24"/>
+  <polygon points="405,322 500,278 598,322 500,356" fill="#293548"/>
+  <polygon points="432,286 500,252 568,286 500,312" fill="#334155"/>
+  <rect x="482" y="246" width="36" height="10" rx="2" fill="url(#gold)"/>
+
+  <!-- East-Bank Golden Stepped Pyramid & Obelisk Silhouette -->
+  <polygon points="840,392 910,296 980,392" fill="#e7c68a"/>
+  <polygon points="910,296 980,392 926,412" fill="#b88948"/>
+  <polygon points="887,328 910,296 933,328" fill="url(#gold)"/>
+
+  <!-- Warm Glowing Voxel Lanterns & Chibi Citizens -->
+  <circle cx="500" cy="466" r="14" fill="#fb923c" opacity="0.85"/>
+  <circle cx="500" cy="464" r="7" fill="#fef08a"/>
+  <rect x="462" y="454" width="12" height="18" fill="#2f8575"/>
+  <rect x="460" y="446" width="16" height="7" fill="#dfc082"/>
+  <rect x="534" y="448" width="12" height="18" fill="#c84332"/>
+  <rect x="532" y="440" width="16" height="7" fill="#dfc082"/>
+  <rect x="646" y="424" width="11" height="17" fill="#2563eb"/>
+  <rect x="645" y="416" width="14" height="7" fill="#fbbf24"/>
+
+  <!-- Carved Title Plaque -->
+  <rect x="64" y="56" width="520" height="128" rx="14" fill="#1b140d" fill-opacity="0.88" stroke="#d4a853" stroke-width="3"/>
+  <text x="96" y="114" fill="#fef3c7" font-family="'Noto Serif SC','Songti SC',serif" font-size="44" font-weight="700">四朝神迹 · 体素古文明</text>
+  <text x="98" y="154" fill="#fbbf24" font-family="'Plus Jakarta Sans',sans-serif" font-size="21" font-weight="600" letter-spacing="2">ANCIENT REALMS · VERTECS VOXEL GOD-SIM</text>
+</svg>

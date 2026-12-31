@@ -1,0 +1,83 @@
+@import 'tailwindcss';
+@import '@orbisloom/design-system/theme/tailwind-v4';
+@import './animations.css';
+
+@source "../";
+
+@custom-variant dark (&:is(.dark *));
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+    border-color: var(--color-ol-border-l1);
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-sans);
+    background-color: var(--color-ol-bg-body);
+    color: var(--color-ol-text-default);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+
+  body[data-scroll-locked] {
+    margin-right: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  /* Subtle precision scrollbars */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-ol-border-l2);
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-ol-border-l3);
+  }
+}
+
+.ol-theme-switching *,
+.ol-theme-switching *::before,
+.ol-theme-switching *::after {
+  transition: none !important;
+}
+
+/* Electron Desktop Shell drag-region helpers */
+.ol-app-drag {
+  -webkit-app-region: drag;
+  user-select: none;
+}
+
+.ol-app-no-drag {
+  -webkit-app-region: no-drag;
+}
+
+.ol-checkerboard {
+  background-color: var(--color-ol-bg-input);
+  background-image:
+    linear-gradient(45deg, var(--color-ol-bg-checker) 25%, transparent 25%),
+    linear-gradient(-45deg, var(--color-ol-bg-checker) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, var(--color-ol-bg-checker) 75%),
+    linear-gradient(-45deg, transparent 75%, var(--color-ol-bg-checker) 75%);
+  background-size: 10px 10px;
+  background-position:
+    0 0,
+    0 5px,
+    5px -5px,
+    -5px 0;
+}
