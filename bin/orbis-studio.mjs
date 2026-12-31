@@ -8,7 +8,7 @@
  * (or runs pure headless with `--headless`).
  *
  * Usage:
- *   npx github:OrbisLoom/studio-releases [options]
+ *   npx @orbisloom/studio [options]
  *   orbis-studio [--headless] [--no-open] [--port 18420] [--lan] [--token <secret>] [--update]
  */
 import crypto from 'node:crypto';
@@ -83,7 +83,7 @@ function printHelp() {
 OrbisLoom Studio — Headless & Browser-Mode Launcher
 
 Usage:
-  npx github:OrbisLoom/studio-releases [options]
+  npx @orbisloom/studio [options]
   orbis-studio [options]
 
 Options:

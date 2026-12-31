@@ -14,13 +14,13 @@
 
 ```bash
 # 默认：下载并校验 ~1.1 MB 运行时，自动在你的默认浏览器打开 Studio
-npx github:OrbisLoom/studio-releases
+npx @orbisloom/studio
 
 # 纯无头模式（仅启动本地 Daemon + MCP，不弹浏览器，适合 SSH / WSL / CLI 工作流）
-npx github:OrbisLoom/studio-releases --headless
+npx @orbisloom/studio --headless
 
 # 自定义端口或局域网协作
-npx github:OrbisLoom/studio-releases --port 18420 --lan
+npx @orbisloom/studio --port 18420 --lan
 ```
 
 > 环境要求：Node.js `>= 20`。首次运行自动从 Cloudflare R2 边缘直链拉取并校验 SHA-256，缓存在 `~/.orbisloom/cli-runtime`。

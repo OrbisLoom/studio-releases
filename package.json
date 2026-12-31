@@ -13,8 +13,7 @@
     "url": "https://github.com/OrbisLoom/studio-releases/issues"
   },
   "bin": {
-    "orbis-studio": "./bin/orbis-studio.mjs",
-    "orbisloom-studio": "./bin/orbis-studio.mjs"
+    "orbis-studio": "./bin/orbis-studio.mjs"
   },
   "files": [
     "bin/",
