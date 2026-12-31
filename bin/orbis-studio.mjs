@@ -17,8 +17,11 @@ import fsp from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { spawn } from 'node:child_process';
-import { pathToFileURL } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import zlib from 'node:zlib';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const CLI_PKG_ROOT = path.resolve(__dirname, '..');
 
 const DEFAULT_MANIFEST_URL =
   process.env.ORBIS_OTA_MANIFEST_URL?.trim() ||
@@ -274,6 +277,18 @@ async function main() {
   }
 
   const runtime = await ensureRuntime({ forceUpdate: opts.forceUpdate, offline: opts.offline });
+
+  // Link CLI package node_modules (e.g. optional esbuild) into cached runtime so ESM `import('esbuild')` resolves cleanly
+  const cliNodeModules = path.join(CLI_PKG_ROOT, 'node_modules');
+  const runtimeNodeModules = path.join(runtime.dir, 'node_modules');
+  if (fs.existsSync(cliNodeModules) && !fs.existsSync(runtimeNodeModules)) {
+    try {
+      fs.symlinkSync(cliNodeModules, runtimeNodeModules, process.platform === 'win32' ? 'junction' : 'dir');
+    } catch {
+      // non-fatal: daemon degrades cleanly if esbuild is unavailable
+    }
+  }
+
   const daemonModule = await import(pathToFileURL(path.join(runtime.dir, 'daemon.mjs')).href);
   if (typeof daemonModule.startLocalDaemon !== 'function') {
     throw new Error('Runtime daemon.mjs does not export startLocalDaemon()');
