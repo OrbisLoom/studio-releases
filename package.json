@@ -11,13 +11,13 @@
   "homepage": "https://studio.orbisloom.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/OrbisLoom/studio-releases.git"
+    "url": "git+https://github.com/OrbisLoom/studio-releases.git"
   },
   "bugs": {
     "url": "https://github.com/OrbisLoom/studio-releases/issues"
   },
   "bin": {
-    "orbis-studio": "./bin/orbis-studio.mjs"
+    "orbis-studio": "bin/orbis-studio.mjs"
   },
   "files": [
     "bin/",
