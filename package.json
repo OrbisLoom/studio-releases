@@ -1,0 +1,39 @@
+{
+  "name": "@orbisloom/studio",
+  "version": "0.1.3",
+  "description": "OrbisLoom Studio — Headless & Bring-Your-Own-Browser launcher (Creative OS canvas + Live 3D Stage + MCP daemon)",
+  "type": "module",
+  "license": "SEE LICENSE IN README.md",
+  "homepage": "https://studio.orbisloom.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/OrbisLoom/studio-releases.git"
+  },
+  "bugs": {
+    "url": "https://github.com/OrbisLoom/studio-releases/issues"
+  },
+  "bin": {
+    "orbis-studio": "./bin/orbis-studio.mjs",
+    "orbisloom-studio": "./bin/orbis-studio.mjs"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "optionalDependencies": {
+    "esbuild": "^0.25.0"
+  },
+  "keywords": [
+    "orbisloom",
+    "vertecs",
+    "3d",
+    "game-engine",
+    "mcp",
+    "creative-os",
+    "ai-game-dev"
+  ]
+}
